@@ -1,8 +1,10 @@
 # SeaTech Mod
 
-Bộ tiện ích Minecraft hỗ trợ xây farm, đặt block theo schematic và quản lý Crafter.
+Bộ tiện ích Minecraft của SeaTech: hỗ trợ xây farm, đặt block theo schematic, quản lý Crafter và treo AFK.
 
-**Minecraft 1.21.11 · Fabric · Meteor Client**
+**Minecraft 1.21.11 · Fabric**
+
+Easyplace và SeaTechCrafter dùng cùng Meteor Client. AFK Helper chạy độc lập trên Fabric và yêu cầu Fabric API.
 
 [Tham gia Discord SeaTech](https://discord.gg/seatechh) để nhận mod, schematic miễn phí và hỗ trợ sử dụng.
 
@@ -12,6 +14,7 @@ Bộ tiện ích Minecraft hỗ trợ xây farm, đặt block theo schematic và
 | --- | --- | --- | --- |
 | **SeaTech Easyplace** | **1.0.5** | Hỗ trợ đặt block theo schematic, căn hướng và Main Menu SeaTech. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTech-Easyplace-1.21.11-1.0.5.jar)** |
 | **SeaTechCrafter** | **1.0.0** | Thiết lập mẫu ô chế tạo, kiểm tra và dọn dàn Crafter. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTechCrafter-1.21.11-1.0.0.jar)** |
+| **AFK Helper** | **1.1.1** | Giữ chuột trái + phải, tự reconnect và gửi thông báo Discord. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/afkhelper-1.1.1.jar)** |
 
 ## SeaTech Easyplace
 
@@ -48,15 +51,76 @@ Bộ công cụ hỗ trợ thiết lập và kiểm tra dàn Crafter.
 | **Crafter Cleaner** | Giữ vật phẩm trong whitelist; tự lấy vào túi hoặc vứt vật phẩm ngoài danh sách khỏi Crafter đang mở. |
 | **GUI Close** | Tự đóng giao diện Crafter, rương, hopper và các giao diện được chọn sau thời gian tùy chỉnh. |
 
+## AFK Helper
+
+Tiện ích treo AFK phía client, hỗ trợ giữ chuột, kết nối lại server và theo dõi qua Discord.
+
+### Tính năng
+
+- **Giữ chuột trái + phải:** bật/tắt bằng một phím.
+- **Auto reconnect:** tự kết nối lại server sau khi mất kết nối; chỉnh thời gian chờ bằng lệnh.
+- **Đếm ngược reconnect:** hiển thị thời gian chờ trên màn hình mất kết nối.
+- **Discord webhook:** gửi thông báo mất kết nối, kết nối lại và dừng do thông báo server; có tùy chọn báo khi người chơi lại gần.
+- **Dừng khi server cập nhật:** bản 1.1.1 tự thoát và dừng reconnect khi phát hiện thông báo khớp danh sách `stopPhrases`.
+
+### Phím tắt mặc định
+
+| Phím | Chức năng |
+| --- | --- |
+| **F8** | Bật/tắt giữ chuột trái + phải. |
+| **F9** | Bật/tắt auto reconnect. |
+
+Đổi phím tại **Options → Controls → Key Binds → AFK Helper**.
+
+### Lệnh trong game
+
+| Lệnh | Chức năng |
+| --- | --- |
+| `/autoreconnect` | Xem trạng thái auto reconnect và thời gian chờ. |
+| `/autoreconnect on` | Bật auto reconnect. |
+| `/autoreconnect off` | Tắt auto reconnect. |
+| `/autoreconnect set <seconds>` | Đặt thời gian chờ reconnect theo giây. Ví dụ: `/autoreconnect set 5`. |
+| `/webhook` | Xem trạng thái cấu hình webhook. |
+| `/webhook set <url>` | Lưu URL Discord webhook và gửi tin nhắn thử. |
+| `/webhook test` | Gửi tin nhắn thử đến webhook đã cấu hình. |
+| `/webhook clear` | Xóa webhook đã lưu. |
+| `/webhook player on` | Bật thông báo khi người chơi lại gần. |
+| `/webhook player off` | Tắt thông báo khi người chơi lại gần. |
+
+URL webhook dùng dạng `https://discord.com/api/webhooks/...`.
+
+### Cấu hình dừng tự động
+
+File cấu hình nằm tại `config/afkhelper.json` trong thư mục game. Danh sách `stopPhrases` mặc định của **1.1.1** gồm:
+
+- `Servers are updating, do not teleport`
+- `Your server is restarting`
+- `You are waiting in proxy limbo`
+- `Connected to proxy limbo`
+
+Khi gặp một trong các thông báo này, mod tự thoát server và dừng reconnect. Đây là hành vi có sẵn trong file **1.1.1** được cung cấp ở repo.
+
 ## Cài đặt
 
-1. Chuẩn bị **Minecraft 1.21.11**, **Java 21 trở lên**, **Fabric Loader** và **Meteor Client** tương thích. Easyplace 1.0.5 yêu cầu Fabric Loader **0.19.5 trở lên**.
-2. Để dùng Easyplace theo schematic, cài **Litematica** và các thư viện mà Litematica yêu cầu, gồm **MaLiLib**.
-3. Tải mod cần dùng ở bảng phía trên, rồi đặt file `.jar` vào thư mục `.minecraft/mods`.
-4. Nếu cập nhật Easyplace, xóa file Easyplace phiên bản cũ trước khi thêm bản mới.
-5. Khởi động game bằng Fabric và mở giao diện Meteor để cấu hình module.
+### Yêu cầu theo từng mod
+
+| Mod | Minecraft | Môi trường và thư viện |
+| --- | --- | --- |
+| **SeaTech Easyplace 1.0.5** | **1.21.11** | Java 21+, Fabric Loader 0.19.5+, Meteor Client; dùng Litematica và MaLiLib cho schematic. |
+| **SeaTechCrafter 1.0.0** | **1.21.11** | Java 21+, Fabric Loader và Meteor Client tương thích. |
+| **AFK Helper 1.1.1** | **1.21.11** | Java 21+, Fabric Loader 0.17.0+ và Fabric API tương thích. Không yêu cầu Meteor Client. |
+
+### Các bước cài
+
+1. Cài Fabric và các thư viện tương ứng với mod cần dùng trong bảng trên.
+2. Tải file `.jar` từ mục **Tải xuống**, rồi đặt vào thư mục `mods` của bản Minecraft đang chạy. Với launcher mặc định, đường dẫn là `.minecraft/mods`.
+3. Khi cập nhật, xóa file phiên bản cũ của cùng mod trước khi thêm bản mới.
+4. Khởi động Minecraft bằng Fabric.
+5. Với **Easyplace / SeaTechCrafter**, mở giao diện Meteor để bật và cấu hình module. Với **AFK Helper**, vào server rồi dùng **F8**, **F9** hoặc các lệnh ở trên.
 
 Chỉ bật một công cụ tự động đặt block tại một thời điểm. Các mod thay Main Menu khác có thể ảnh hưởng đến giao diện SeaTech.
+
+Có thể đối chiếu mã SHA-256 của các file tải xuống trong [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Cộng đồng
 

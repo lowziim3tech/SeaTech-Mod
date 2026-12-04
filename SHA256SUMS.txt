@@ -1,2 +1,3 @@
 6cf14a5aced2333fe1ad1d8a1818031ba2f8feb83da1cedf933be40be7e85e91  mods/SeaTechCrafter-1.21.11-1.0.0.jar
 3d0aec7957da620262474c5f84fea92e462900b4f06fd22035e9339c2ad81bc9  mods/SeaTech-Easyplace-1.21.11-1.0.5.jar
+b2d37d2dea1715868954b13f9b5d9a699d99f71dff768bc66fe91a5143db008d  mods/afkhelper-1.1.1.jar
