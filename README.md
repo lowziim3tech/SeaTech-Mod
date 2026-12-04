@@ -12,13 +12,15 @@ Easyplace và SeaTechCrafter dùng cùng Meteor Client. AutoSellAxe chạy độ
 
 | Mod | Phiên bản | Công dụng | Download |
 | --- | --- | --- | --- |
-| **SeaTech Easyplace** | **1.0.5** | Hỗ trợ đặt block theo schematic, căn hướng và Main Menu SeaTech. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTech-Easyplace-1.21.11-1.0.5.jar)** |
+| **SeaTech Easyplace** | **1.0.6** | Hỗ trợ đặt block theo schematic, căn hướng và Main Menu SeaTech. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTech-Easyplace-1.21.11-1.0.6.jar)** |
 | **SeaTechCrafter** | **1.0.0** | Thiết lập mẫu ô chế tạo, kiểm tra và dọn dàn Crafter. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTechCrafter-1.21.11-1.0.0.jar)** |
 | **AutoSellAxe** | **1.1.2** | Main Menu SeaTech, giữ chuột trái + phải, reconnect và webhook Discord. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/AutoSellAxe-1.1.2.jar)** |
 
 ## SeaTech Easyplace
 
 Hỗ trợ chọn vật liệu và căn hướng block theo schematic khi xây farm.
+
+Bản **1.0.6** đồng bộ tên tác giả addon thành **SeaTech** và chuyển namespace lõi xoay sang `dev.seatech.easyplace.rotation`. Logic đặt block và mã định danh cấu hình được giữ nguyên. Thông tin tác giả và giấy phép của các thành phần tích hợp nằm trong `META-INF/licenses/` của file JAR.
 
 - **Đặt theo schematic:** tìm góc đặt phù hợp với hướng block trong bản thiết kế.
 - **Chọn vật liệu:** tự chọn vật liệu trên hotbar hoặc lấy từ túi đồ khi bật tùy chọn tương ứng.
@@ -113,7 +115,7 @@ Khi gặp một trong các thông báo này, mod tự thoát server và dừng r
 
 | Mod | Minecraft | Môi trường và thư viện |
 | --- | --- | --- |
-| **SeaTech Easyplace 1.0.5** | **1.21.11** | Java 21+, Fabric Loader 0.19.5+, Meteor Client; dùng Litematica và MaLiLib cho schematic. |
+| **SeaTech Easyplace 1.0.6** | **1.21.11** | Java 21+, Fabric Loader 0.19.5+, Meteor Client; dùng Litematica và MaLiLib cho schematic. |
 | **SeaTechCrafter 1.0.0** | **1.21.11** | Java 21+, Fabric Loader và Meteor Client tương thích. |
 | **AutoSellAxe 1.1.2** | **1.21.11** | Java 21+, Fabric Loader 0.17.0+ và Fabric API tương thích. Không yêu cầu Meteor Client. |
 

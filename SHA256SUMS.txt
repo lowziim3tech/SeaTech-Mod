@@ -1,3 +1,4 @@
 6cf14a5aced2333fe1ad1d8a1818031ba2f8feb83da1cedf933be40be7e85e91  mods/SeaTechCrafter-1.21.11-1.0.0.jar
 3d0aec7957da620262474c5f84fea92e462900b4f06fd22035e9339c2ad81bc9  mods/SeaTech-Easyplace-1.21.11-1.0.5.jar
 7e36490de717726d96e482a0faafd21e0d6d157ae9a8c5be195328367b35ad90  mods/AutoSellAxe-1.1.2.jar
+220d7f30ba08f2fbcdbd083bb91066c0f3bfbbeca8bb6af059070573226fa21d  mods/SeaTech-Easyplace-1.21.11-1.0.6.jar
