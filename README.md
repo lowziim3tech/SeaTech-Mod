@@ -14,7 +14,7 @@ Easyplace và SeaTechCrafter dùng cùng Meteor Client. AutoSellAxe chạy độ
 | --- | --- | --- | --- |
 | **SeaTech Easyplace** | **1.0.5** | Hỗ trợ đặt block theo schematic, căn hướng và Main Menu SeaTech. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTech-Easyplace-1.21.11-1.0.5.jar)** |
 | **SeaTechCrafter** | **1.0.0** | Thiết lập mẫu ô chế tạo, kiểm tra và dọn dàn Crafter. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTechCrafter-1.21.11-1.0.0.jar)** |
-| **AutoSellAxe** | **1.1.1** | Giữ chuột trái + phải, tự reconnect và gửi thông báo Discord. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/AutoSellAxe-1.1.1.jar)** |
+| **AutoSellAxe** | **1.1.2** | Main Menu SeaTech, giữ chuột trái + phải, reconnect và webhook Discord. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/AutoSellAxe-1.1.2.jar)** |
 
 ## SeaTech Easyplace
 
@@ -55,13 +55,20 @@ Bộ công cụ hỗ trợ thiết lập và kiểm tra dàn Crafter.
 
 Tiện ích treo AFK phía client, hỗ trợ giữ chuột, kết nối lại server và theo dõi qua Discord.
 
+### Giao diện Main Menu SeaTech
+
+Từ **1.1.2**, AutoSellAxe có nền giấy vẽ tay và bố cục menu giống **SeaTech Easyplace**. Các nút **Singleplayer**, **Multiplayer**, **Options**, **Quit Game** và **Discord** hoạt động theo chức năng tương ứng; vị trí nút tự căn theo kích thước cửa sổ và GUI Scale.
+
+Giao diện chạy độc lập trên Fabric, không yêu cầu Meteor Client. Khi cài cùng SeaTech Easyplace, AutoSellAxe nhường phần menu cho Easyplace để tránh áp dụng hai lần.
+
+
 ### Tính năng
 
 - **Giữ chuột trái + phải:** bật/tắt bằng một phím.
 - **Auto reconnect:** tự kết nối lại server sau khi mất kết nối; chỉnh thời gian chờ bằng lệnh.
 - **Đếm ngược reconnect:** hiển thị thời gian chờ trên màn hình mất kết nối.
 - **Discord webhook:** gửi thông báo mất kết nối, kết nối lại và dừng do thông báo server; có tùy chọn báo khi người chơi lại gần.
-- **Dừng khi server cập nhật:** bản 1.1.1 tự thoát và dừng reconnect khi phát hiện thông báo khớp danh sách `stopPhrases`.
+- **Dừng khi server cập nhật:** bản 1.1.2 tự thoát và dừng reconnect khi phát hiện thông báo khớp danh sách `stopPhrases`.
 
 ### Phím tắt mặc định
 
@@ -91,14 +98,14 @@ URL webhook dùng dạng `https://discord.com/api/webhooks/...`.
 
 ### Cấu hình dừng tự động
 
-File cấu hình nằm tại `config/afkhelper.json` trong thư mục game. Danh sách `stopPhrases` mặc định của **1.1.1** gồm:
+File cấu hình nằm tại `config/afkhelper.json` trong thư mục game. Danh sách `stopPhrases` mặc định của **1.1.2** gồm:
 
 - `Servers are updating, do not teleport`
 - `Your server is restarting`
 - `You are waiting in proxy limbo`
 - `Connected to proxy limbo`
 
-Khi gặp một trong các thông báo này, mod tự thoát server và dừng reconnect. Đây là hành vi có sẵn trong file **1.1.1** được cung cấp ở repo.
+Khi gặp một trong các thông báo này, mod tự thoát server và dừng reconnect. Đây là hành vi có sẵn trong file **1.1.2** được cung cấp ở repo.
 
 ## Cài đặt
 
@@ -108,7 +115,7 @@ Khi gặp một trong các thông báo này, mod tự thoát server và dừng r
 | --- | --- | --- |
 | **SeaTech Easyplace 1.0.5** | **1.21.11** | Java 21+, Fabric Loader 0.19.5+, Meteor Client; dùng Litematica và MaLiLib cho schematic. |
 | **SeaTechCrafter 1.0.0** | **1.21.11** | Java 21+, Fabric Loader và Meteor Client tương thích. |
-| **AutoSellAxe 1.1.1** | **1.21.11** | Java 21+, Fabric Loader 0.17.0+ và Fabric API tương thích. Không yêu cầu Meteor Client. |
+| **AutoSellAxe 1.1.2** | **1.21.11** | Java 21+, Fabric Loader 0.17.0+ và Fabric API tương thích. Không yêu cầu Meteor Client. |
 
 ### Các bước cài
 
