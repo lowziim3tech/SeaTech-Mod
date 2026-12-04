@@ -4,7 +4,7 @@ Bộ tiện ích Minecraft của SeaTech: hỗ trợ xây farm, đặt block the
 
 **Minecraft 1.21.11 · Fabric**
 
-Easyplace và SeaTechCrafter dùng cùng Meteor Client. AFK Helper chạy độc lập trên Fabric và yêu cầu Fabric API.
+Easyplace và SeaTechCrafter dùng cùng Meteor Client. AutoSellAxe chạy độc lập trên Fabric và yêu cầu Fabric API.
 
 [Tham gia Discord SeaTech](https://discord.gg/seatechh) để nhận mod, schematic miễn phí và hỗ trợ sử dụng.
 
@@ -14,7 +14,7 @@ Easyplace và SeaTechCrafter dùng cùng Meteor Client. AFK Helper chạy độc
 | --- | --- | --- | --- |
 | **SeaTech Easyplace** | **1.0.5** | Hỗ trợ đặt block theo schematic, căn hướng và Main Menu SeaTech. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTech-Easyplace-1.21.11-1.0.5.jar)** |
 | **SeaTechCrafter** | **1.0.0** | Thiết lập mẫu ô chế tạo, kiểm tra và dọn dàn Crafter. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/SeaTechCrafter-1.21.11-1.0.0.jar)** |
-| **AFK Helper** | **1.1.1** | Giữ chuột trái + phải, tự reconnect và gửi thông báo Discord. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/afkhelper-1.1.1.jar)** |
+| **AutoSellAxe** | **1.1.1** | Giữ chuột trái + phải, tự reconnect và gửi thông báo Discord. | **[Tải file .jar](https://github.com/lowziim3tech/SeaTech-Mod/raw/refs/heads/main/mods/AutoSellAxe-1.1.1.jar)** |
 
 ## SeaTech Easyplace
 
@@ -51,7 +51,7 @@ Bộ công cụ hỗ trợ thiết lập và kiểm tra dàn Crafter.
 | **Crafter Cleaner** | Giữ vật phẩm trong whitelist; tự lấy vào túi hoặc vứt vật phẩm ngoài danh sách khỏi Crafter đang mở. |
 | **GUI Close** | Tự đóng giao diện Crafter, rương, hopper và các giao diện được chọn sau thời gian tùy chỉnh. |
 
-## AFK Helper
+## AutoSellAxe
 
 Tiện ích treo AFK phía client, hỗ trợ giữ chuột, kết nối lại server và theo dõi qua Discord.
 
@@ -70,7 +70,7 @@ Tiện ích treo AFK phía client, hỗ trợ giữ chuột, kết nối lại s
 | **F8** | Bật/tắt giữ chuột trái + phải. |
 | **F9** | Bật/tắt auto reconnect. |
 
-Đổi phím tại **Options → Controls → Key Binds → AFK Helper**.
+Đổi phím tại **Options → Controls → Key Binds → AutoSellAxe**.
 
 ### Lệnh trong game
 
@@ -108,7 +108,7 @@ Khi gặp một trong các thông báo này, mod tự thoát server và dừng r
 | --- | --- | --- |
 | **SeaTech Easyplace 1.0.5** | **1.21.11** | Java 21+, Fabric Loader 0.19.5+, Meteor Client; dùng Litematica và MaLiLib cho schematic. |
 | **SeaTechCrafter 1.0.0** | **1.21.11** | Java 21+, Fabric Loader và Meteor Client tương thích. |
-| **AFK Helper 1.1.1** | **1.21.11** | Java 21+, Fabric Loader 0.17.0+ và Fabric API tương thích. Không yêu cầu Meteor Client. |
+| **AutoSellAxe 1.1.1** | **1.21.11** | Java 21+, Fabric Loader 0.17.0+ và Fabric API tương thích. Không yêu cầu Meteor Client. |
 
 ### Các bước cài
 
@@ -116,7 +116,7 @@ Khi gặp một trong các thông báo này, mod tự thoát server và dừng r
 2. Tải file `.jar` từ mục **Tải xuống**, rồi đặt vào thư mục `mods` của bản Minecraft đang chạy. Với launcher mặc định, đường dẫn là `.minecraft/mods`.
 3. Khi cập nhật, xóa file phiên bản cũ của cùng mod trước khi thêm bản mới.
 4. Khởi động Minecraft bằng Fabric.
-5. Với **Easyplace / SeaTechCrafter**, mở giao diện Meteor để bật và cấu hình module. Với **AFK Helper**, vào server rồi dùng **F8**, **F9** hoặc các lệnh ở trên.
+5. Với **Easyplace / SeaTechCrafter**, mở giao diện Meteor để bật và cấu hình module. Với **AutoSellAxe**, vào server rồi dùng **F8**, **F9** hoặc các lệnh ở trên.
 
 Chỉ bật một công cụ tự động đặt block tại một thời điểm. Các mod thay Main Menu khác có thể ảnh hưởng đến giao diện SeaTech.
 
